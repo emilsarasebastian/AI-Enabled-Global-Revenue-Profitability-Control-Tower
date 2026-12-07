@@ -1,0 +1,35 @@
+
+# Tableau temporary and backup files
+*.tmp
+*.bak
+*.log
+*.hyper.lock
+*.twb~
+*.twbx~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code local files
+.vscode/*.local.json
+
+# Python cache (if used for data preparation)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Temporary exports
+*.temp
+*.swp
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Tableau temporary and backup files
+*.twbr
+*.tmp
