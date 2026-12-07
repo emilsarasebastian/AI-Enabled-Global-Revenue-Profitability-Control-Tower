@@ -1,65 +1,170 @@
-# Global Sales Performance & Profitability Dashboard
+# AI Enabled Global Revenue and Profitability Control Tower
 
-## 1. Project Overview
+An interactive Tableau-based Business Intelligence project designed to analyze global sales performance, monitor profitability, evaluate regional and product performance, and support business decision-making through interactive dashboards.
 
-An interactive Business Intelligence dashboard developed using Tableau Public to analyze global sales performance, revenue trends, and profitability across geographical regions, product categories, and customer segments.
+---
 
-This project transforms raw sales transaction data into meaningful business insights through executive KPI monitoring, interactive visualizations, geographical analysis, and profitability scenario analysis.
+## 📊 Dashboard Preview
 
-**Project Title:** AI-Enabled Global Revenue & Profitability Control Tower
+The following images provide a visual preview of the Tableau dashboards developed for this project. Click any image to view it in full size.
 
-## 2. Business Objectives
+### 1. Global Sales Overview
 
-- Monitor overall sales and profit performance.
-- Compare regional and country-level sales.
-- Identify high-performing product categories.
-- Analyze customer segment contributions.
-- Track monthly and yearly sales trends.
-- Evaluate profitability under different discount scenarios.
-- Support data-driven business decision-making.
+[![Global Sales Overview](Images/Global_Sales_Overview.png)](Images/Global_Sales_Overview.png)
 
-## 3. Technology Stack
+### 2. Geographical Sales Analysis
 
-- Tableau Public – Dashboard development and visualization.
-- Microsoft Excel – Data handling and inspection.
-- CSV – Dataset storage and management.
-- Visual Analytics – Business performance analysis.
-- Git – Version control.
-- GitHub – Project hosting and portfolio presentation.
-- Visual Studio Code – Documentation and project management.
+[![Geographical Sales Map](Images/Geographical_Sales_Map.png)](Images/Geographical_Sales_Map.png)
 
-## 4. Dataset Description
+### 3. Sales Performance by Region
 
-The project uses a synthetic dataset containing **500 sales transactions and 11 fields**.
+[![Sales by Region](Images/Sales_by_Region.png)](Images/Sales_by_Region.png)
 
-The dataset includes:
+### 4. Profitability by Region
 
-- Order ID
-- Order Date
+[![Profit by Region](Images/Profit_by_Region.png)](Images/Profit_by_Region.png)
+
+---
+
+## 📌 Project Overview
+
+The Global Revenue and Profitability Control Tower is an interactive data visualization project developed using Tableau.
+
+The project transforms sales transaction data into meaningful business insights through KPI monitoring, geographical analysis, product performance analysis, regional comparisons, and discount What-If analysis.
+
+It helps users understand business performance, identify profitability patterns, and explore the impact of discount adjustments on profit.
+
+## 🎯 Project Objectives
+
+- Analyze overall sales and profit performance.
+- Monitor important financial and business KPIs.
+- Compare sales and profitability across regions.
+- Evaluate product category performance.
+- Analyze customer segment performance.
+- Understand monthly sales trends.
+- Explore the impact of discount adjustments on profitability.
+- Support data-driven business decisions.
+
+## ⭐ Key Features
+
+- Interactive Global Sales and Profitability Dashboard.
+- KPI monitoring for sales, profit, profit margin, and average order value.
+- Regional sales and profit comparisons.
+- Geographical sales visualization.
+- Product category performance analysis.
+- Customer segment analysis.
+- Monthly sales trend analysis.
+- Interactive Region, Year, and Product Category filters.
+- Dashboard filter and highlight actions.
+- Discount What-If parameter analysis.
+
+## 📈 Key Performance Indicators
+
+| KPI | Value |
+|---|---:|
+| Total Sales | $699,643 |
+| Total Profit | $134,980 |
+| Profit Margin | 19.29% |
+| Average Order Value | $1,399.29 |
+
+## 📊 Worksheets Developed
+
+1. Sales by Region
+2. Profit by Region
+3. KPI - Total Sales
+4. KPI - Total Profit
+5. KPI - Profit Margin
+6. KPI - Average Order Value
+7. Monthly Sales Trend
+8. Sales by Product Category
+9. Sales by Customer Segment
+10. Profit by Product Category
+11. Geographical Sales Map
+12. Discount What-If Analysis
+
+## 🔍 Business Analysis Focus
+
+The project focuses on the following business intelligence areas:
+
+- **Sales Analysis:** Understanding revenue trends and overall sales performance.
+- **Profitability Analysis:** Monitoring profit and profit margins.
+- **Regional Performance:** Comparing business performance across geographical regions.
+- **Product Performance:** Identifying product categories contributing to sales and profit.
+- **Margin Analysis:** Evaluating profitability relative to revenue.
+- **Discount Impact:** Exploring how discount adjustments may affect profit.
+- **Revenue Leakage:** Supporting the identification of potential revenue and margin improvement areas.
+- **Market Comparison:** Comparing performance across regions and customer segments.
+
+## 🛠️ Tools and Technologies
+
+- Tableau Desktop
+- Microsoft Excel
+- CSV Dataset
+- Git
+- GitHub
+
+## 📂 Dataset Information
+
+The project uses a synthetic global sales dataset containing 500 transaction records.
+
+**Dataset details:**
+
+- Records: 500
+- Time period: 2022–2025
+- Currency: USD
+- Data type: Synthetic sales transaction data
+
+### Dataset Columns
+
+| Column | Description |
+|---|---|
+| Order_ID | Unique transaction identifier |
+| Order_Date | Date of the transaction |
+| Region | Geographical sales region |
+| Country | Country of the transaction |
+| Product_Category | Product category |
+| Product_Name | Product name |
+| Sales | Revenue generated |
+| Profit | Profit earned |
+| Quantity | Units sold |
+| Discount | Discount applied |
+| Customer_Segment | Customer classification |
+
+## 🎛️ Interactive Dashboard Features
+
+### Filters
+
 - Region
-- Country
+- Year
 - Product Category
-- Product Name
-- Sales
-- Profit
-- Quantity
-- Discount
-- Customer Segment
 
-The dataset covers the period from 2022 to 2025. Monetary values are represented in USD.
+### Dashboard Actions
 
-## 5. Project Structure
+- Interactive filtering across charts.
+- Highlighting related data points.
+- Dynamic comparison of business performance.
+
+### Discount What-If Analysis
+
+A parameter named **Discount Adjustment** allows users to explore different discount scenarios.
+
+The analysis uses the following calculated field:
+
+`SUM([Profit]) - ([Discount Adjustment] * SUM([Sales]))`
+
+This provides a simplified scenario estimate of how an additional discount adjustment could affect current profit.
+
+## 📁 Project Structure
 
 ```text
-Global-Sales-Performance-Profitability-Dashboard/
-│
-├── .vscode/
+AI-Enabled Global Revenue & Profitability Control Tower/
 │
 ├── Data/
 │   └── Global_Sales_Performance_Dataset.csv
 │
-├── Tableau Workbook/
-│   └── AI-Enabled Global Revenue & Profitability Control Tower
+├── Documentation/
+│   ├── Data-Dictionary.md
+│   └── Project-Overview.md
 │
 ├── Images/
 │   ├── Global_Sales_Overview.png
@@ -67,137 +172,265 @@ Global-Sales-Performance-Profitability-Dashboard/
 │   ├── Sales_by_Region.png
 │   └── Profit_by_Region.png
 │
-├── Outputs/
-│
-├── Documentation/
-│   ├── Project-Overview.md
-│   └── Data-Dictionary.md
+├── Tableau Workbook/
+│   ├── AI-Enabled Global Revenue & Profitability Control Tower.twb
+│   └── AI-Enabled Global Revenue & Profitability Control Tower.twbx
 │
 ├── .gitattributes
 ├── .gitignore
 └── README.md
 ```
 
-## 6. Dashboard Features
+## 📚 Project Documentation
 
-### Executive KPI Monitoring
+- [Project Overview](Documentation/Project-Overview.md)
+- [Data Dictionary](Documentation/Data-Dictionary.md)
 
-The dashboard presents four key performance indicators:
+## 📂 Tableau Workbook
 
-- Total Sales
-- Total Profit
-- Profit Margin
-- Average Order Value
+The Tableau Workbook folder contains:
 
-### Regional Performance Analysis
+- **TWB:** Tableau workbook file.
+- **TWBX:** Packaged Tableau workbook file.
 
-- Sales comparison across geographical regions.
-- Profit comparison across geographical regions.
-- Identification of regional performance differences.
+## 💡 Learning Outcomes
 
-### Geographical Sales Analysis
+Through this project, I developed practical experience in:
 
-- Country-level sales visualization.
-- Interactive geographical map.
-- Sales distribution across countries.
+- Data visualization and business intelligence.
+- Creating interactive Tableau dashboards.
+- Designing and monitoring financial KPIs.
+- Performing sales and profitability analysis.
+- Building calculated fields and parameters.
+- Creating dashboard filters and interactive actions.
+- Developing business insights from structured datasets.
+- Managing project files using Git and GitHub.
 
-### Product Category Analysis
+## 👩‍💻 Author
 
-- Sales performance by product category.
-- Profitability comparison across product categories.
-- Identification of high-performing categories.
+**Emil Sara Sebastian**
+# AI Enabled Global Revenue and Profitability Control Tower
 
-### Customer Segment Analysis
+An interactive Tableau-based Business Intelligence project designed to analyze global sales performance, monitor profitability, evaluate regional and product performance, and support business decision-making through interactive dashboards.
 
-- Sales contribution by customer segment.
-- Comparison of customer segment performance.
+---
 
-### Monthly Sales Trend Analysis
+## 📊 Dashboard Preview
 
-- Monthly sales performance visualization.
-- Trend analysis across the 2022–2025 period.
+The following images provide a visual preview of the Tableau dashboards developed for this project. Click any image to view it in full size.
 
-### Interactive Dashboard Capabilities
+### 1. Global Sales Overview
 
-- Region filter.
-- Year filter.
-- Product Category filter.
-- Interactive dashboard filter actions.
-- Hover-based highlight actions.
-- Discount adjustment parameter.
+[![Global Sales Overview](Images/Global_Sales_Overview.png)](Images/Global_Sales_Overview.png)
+
+### 2. Geographical Sales Analysis
+
+[![Geographical Sales Map](Images/Geographical_Sales_Map.png)](Images/Geographical_Sales_Map.png)
+
+### 3. Sales Performance by Region
+
+[![Sales by Region](Images/Sales_by_Region.png)](Images/Sales_by_Region.png)
+
+### 4. Profitability by Region
+
+[![Profit by Region](Images/Profit_by_Region.png)](Images/Profit_by_Region.png)
+
+---
+
+## 📌 Project Overview
+
+The Global Revenue and Profitability Control Tower is an interactive data visualization project developed using Tableau.
+
+The project transforms sales transaction data into meaningful business insights through KPI monitoring, geographical analysis, product performance analysis, regional comparisons, and discount What-If analysis.
+
+It helps users understand business performance, identify profitability patterns, and explore the impact of discount adjustments on profit.
+
+## 🎯 Project Objectives
+
+- Analyze overall sales and profit performance.
+- Monitor important financial and business KPIs.
+- Compare sales and profitability across regions.
+- Evaluate product category performance.
+- Analyze customer segment performance.
+- Understand monthly sales trends.
+- Explore the impact of discount adjustments on profitability.
+- Support data-driven business decisions.
+
+## ⭐ Key Features
+
+- Interactive Global Sales and Profitability Dashboard.
+- KPI monitoring for sales, profit, profit margin, and average order value.
+- Regional sales and profit comparisons.
+- Geographical sales visualization.
+- Product category performance analysis.
+- Customer segment analysis.
+- Monthly sales trend analysis.
+- Interactive Region, Year, and Product Category filters.
+- Dashboard filter and highlight actions.
+- Discount What-If parameter analysis.
+
+## 📈 Key Performance Indicators
+
+| KPI | Value |
+|---|---:|
+| Total Sales | $699,643 |
+| Total Profit | $134,980 |
+| Profit Margin | 19.29% |
+| Average Order Value | $1,399.29 |
+
+## 📊 Worksheets Developed
+
+1. Sales by Region
+2. Profit by Region
+3. KPI - Total Sales
+4. KPI - Total Profit
+5. KPI - Profit Margin
+6. KPI - Average Order Value
+7. Monthly Sales Trend
+8. Sales by Product Category
+9. Sales by Customer Segment
+10. Profit by Product Category
+11. Geographical Sales Map
+12. Discount What-If Analysis
+
+## 🔍 Business Analysis Focus
+
+The project focuses on the following business intelligence areas:
+
+- **Sales Analysis:** Understanding revenue trends and overall sales performance.
+- **Profitability Analysis:** Monitoring profit and profit margins.
+- **Regional Performance:** Comparing business performance across geographical regions.
+- **Product Performance:** Identifying product categories contributing to sales and profit.
+- **Margin Analysis:** Evaluating profitability relative to revenue.
+- **Discount Impact:** Exploring how discount adjustments may affect profit.
+- **Revenue Leakage:** Supporting the identification of potential revenue and margin improvement areas.
+- **Market Comparison:** Comparing performance across regions and customer segments.
+
+## 🛠️ Tools and Technologies
+
+- Tableau Desktop
+- Microsoft Excel
+- CSV Dataset
+- Git
+- GitHub
+
+## 📂 Dataset Information
+
+The project uses a synthetic global sales dataset containing 500 transaction records.
+
+**Dataset details:**
+
+- Records: 500
+- Time period: 2022–2025
+- Currency: USD
+- Data type: Synthetic sales transaction data
+
+### Dataset Columns
+
+| Column | Description |
+|---|---|
+| Order_ID | Unique transaction identifier |
+| Order_Date | Date of the transaction |
+| Region | Geographical sales region |
+| Country | Country of the transaction |
+| Product_Category | Product category |
+| Product_Name | Product name |
+| Sales | Revenue generated |
+| Profit | Profit earned |
+| Quantity | Units sold |
+| Discount | Discount applied |
+| Customer_Segment | Customer classification |
+
+## 🎛️ Interactive Dashboard Features
+
+### Filters
+
+- Region
+- Year
+- Product Category
+
+### Dashboard Actions
+
+- Interactive filtering across charts.
+- Highlighting related data points.
+- Dynamic comparison of business performance.
 
 ### Discount What-If Analysis
 
-An interactive scenario analysis developed using a Tableau parameter and calculated field.
+A parameter named **Discount Adjustment** allows users to explore different discount scenarios.
 
-It allows users to adjust the discount assumption and observe its estimated impact on profit.
+The analysis uses the following calculated field:
 
-## 7. Dashboard Preview
+`SUM([Profit]) - ([Discount Adjustment] * SUM([Sales]))`
 
-### 7.1 Global Sales Overview Dashboard
+This provides a simplified scenario estimate of how an additional discount adjustment could affect current profit.
 
-**Image Filename:** `Global_Sales_Overview.png`
+## 📁 Project Structure
 
-![Global Sales Overview Dashboard](Images/Global_Sales_Overview.png)
+```text
+AI-Enabled Global Revenue & Profitability Control Tower/
+│
+├── Data/
+│   └── Global_Sales_Performance_Dataset.csv
+│
+├── Documentation/
+│   ├── Data-Dictionary.md
+│   └── Project-Overview.md
+│
+├── Images/
+│   ├── Global_Sales_Overview.png
+│   ├── Geographical_Sales_Map.png
+│   ├── Sales_by_Region.png
+│   └── Profit_by_Region.png
+│
+├── Tableau Workbook/
+│   ├── AI-Enabled Global Revenue & Profitability Control Tower.twb
+│   └── AI-Enabled Global Revenue & Profitability Control Tower.twbx
+│
+├── .gitattributes
+├── .gitignore
+└── README.md
+```
 
-### 7.2 Geographical Sales Map
+## 📚 Project Documentation
 
-**Image Filename:** `Geographical_Sales_Map.png`
+- [Project Overview](Documentation/Project-Overview.md)
+- [Data Dictionary](Documentation/Data-Dictionary.md)
 
-![Geographical Sales Map](Images/Geographical_Sales_Map.png)
+## 📂 Tableau Workbook
 
-### 7.3 Sales by Region
+The Tableau Workbook folder contains:
 
-**Image Filename:** `Sales_by_Region.png`
+- **TWB:** Tableau workbook file.
+- **TWBX:** Packaged Tableau workbook file.
 
-![Sales by Region](Images/Sales_by_Region.png)
+## 💡 Learning Outcomes
 
-### 7.4 Profit by Region
+Through this project, I developed practical experience in:
 
-**Image Filename:** `Profit_by_Region.png`
+- Data visualization and business intelligence.
+- Creating interactive Tableau dashboards.
+- Designing and monitoring financial KPIs.
+- Performing sales and profitability analysis.
+- Building calculated fields and parameters.
+- Creating dashboard filters and interactive actions.
+- Developing business insights from structured datasets.
+- Managing project files using Git and GitHub.
 
-![Profit by Region](Images/Profit_by_Region.png)
+## 👩‍💻 Author
 
-## 8. Tableau Workbook
+**Emil Sara Sebastian**
 
-**Workbook Name:** AI-Enabled Global Revenue & Profitability Control Tower
+B.Com Final Year Student
 
-**Platform:** Tableau Public
+Interested in Finance, Accounting, Business Intelligence, and Data Analytics.
 
-## 9. Key Business Insights
+---
 
-The dashboard enables users to:
+⭐ If you find this project interesting, feel free to explore the repository and its Tableau workbook.
 
-- Monitor overall revenue and profitability.
-- Identify regional sales performance differences.
-- Understand geographical sales distribution.
-- Evaluate product category contributions.
-- Analyze customer segment performance.
-- Observe monthly sales trends.
-- Explore estimated profit changes under different discount assumptions.
+Interested in Finance, Accounting, Business Intelligence, and Data Analytics.
 
-## 10. Project Status
+---
 
-**Status: Completed**
-
-Completed development activities:
-
-- Project folder setup.
-- Synthetic dataset preparation.
-- Tableau data connection and validation.
-- KPI creation and calculated fields.
-- Regional and product-level visualizations.
-- Geographical sales map development.
-- Interactive dashboard creation.
-- Filter and highlight action configuration.
-- Discount What-If Analysis.
-- Dashboard testing and visual refinement.
-- GitHub documentation and screenshot preparation.
-
-## 11. Disclaimer
-
-This project uses synthetic data created for educational and portfolio purposes. It does not represent actual company transactions or the financial performance of any real organization.
-
-## 12. Author
-
-Developed as a Business Intelligence and Data Analytics portfolio project to demonstrate skills in Tableau, data visualization, KPI monitoring, interactive dashboard development, and business performance analysis.
+⭐ If you find this project interesting, feel free to explore the repository and its Tableau workbook.
